@@ -1,4 +1,4 @@
-# Algoritmos cuánticos para ecuaciones de evolución DGLAP
+# Algoritmos cuánticos para la resolución de ecuaciones diferenciales
 
 ![Python](https://img.shields.io/badge/python-3.13-blue)
 ![PennyLane](https://img.shields.io/badge/PennyLane-0.44-ff69b4)
